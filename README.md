@@ -1,13 +1,9 @@
-# FramePrime Examples
+# FramePrime examples
 
-Explore real examples of supported caption workflows and product demonstrations.
+The [caption guide](https://frameprime.app/features/guide/#caption-modes) shows how the same workflow produces original-language, translated and bilingual captions.
 
-| Example | Description |
+| Example | What to inspect |
 | --- | --- |
-| [Original Voice](https://frameprime.app/features/guide/#caption-modes) | Caption the spoken source language without translation. |
-| [Translated Captions](https://frameprime.app/features/guide/#caption-modes) | Create captions in a supported selected language. |
-| [Dual Captions](https://frameprime.app/features/guide/#caption-modes) | Display a supported pair of caption languages. |
-| [Drag-and-drop walkthrough](https://github.com/frameprime/showcase/blob/main/media/ui/frameprime_dragdrop_to_captions_17s.mp4) | Product demonstration with a caption output example. |
-| [Approved sample-output policy](https://github.com/frameprime/showcase/blob/main/examples/sample-output.md) | Public example conditions and usage scope. |
-
-See the [media inventory](https://github.com/frameprime/showcase/blob/main/media/README.md) for context and privacy review. Operator-run examples are not a guarantee for every source or customer outcome.
+| [Upload walkthrough](https://github.com/frameprime/showcase/blob/main/media/ui/frameprime_dragdrop_to_captions_17s.mp4) | Follow a file from selection to caption output. |
+| [Sample outputs](https://github.com/frameprime/showcase/blob/main/examples/sample-output.md) | Compare original and captioned frames, then play the translated examples. |
+| [Media inventory](https://github.com/frameprime/showcase/blob/main/media/README.md) | Check provenance, recording dates and usage restrictions. |
